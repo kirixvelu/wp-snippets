@@ -1,4 +1,4 @@
-/* User preferred smooth scroll */
+/* preferred smooth scroll / Kiri Vadivelu / 2026 */
 @media (prefers-reduced-motion: no-preference) {
   html {
     scroll-behavior: smooth;
