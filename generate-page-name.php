@@ -1,6 +1,6 @@
 <?php
-// Auto Body Class / Kiri Vadivelu / 2026
-function add_body_class( $classes ) {
+// Generate Page Name / Kiri Vadivelu / 2026
+function generate_page_name( $classes ) {
     global $post;
     if ( is_page() ) {
         $slug = mb_substr( $post->post_name, 0, 20 ); // Maximum 20 chars
@@ -8,4 +8,4 @@ function add_body_class( $classes ) {
     }
     return $classes;
 }
-add_filter( 'body_class', 'add_body_class' ); 
+add_filter( 'body_class', 'generate_page_name' ); 
