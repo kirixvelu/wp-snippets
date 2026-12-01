@@ -1,4 +1,5 @@
-/* Add Hash to tag cloud  */
+/* Style Tag Cloud / Kiri Vadivelu / 2026 */
+/* Add Hash to tag cloud list */
 a[class^="tag-cloud-link"]::before {
   content: "#";
   font-weight: bold;
