@@ -1,0 +1,7 @@
+/* Style Video Post / Kiri Vadivelu / 2026 */
+/* Hide featured image & title for Video format Post */
+/* Only apply on single template view of 2025 theme */
+body.single-format-video .wp-block-post-featured-image,
+body.single-format-video .wp-block-post-title {
+  display: none !important;
+}
