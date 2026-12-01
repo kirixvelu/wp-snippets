@@ -1,5 +1,5 @@
 <?php
-// Auto Fix Image / Kiri Vadivelu / 2026
+// Auto Image Bulk / Kiri Vadivelu / 2026
 // Run once to fix existing image metadata
 function bulk_fix_alt() {
     if ( get_option( 'alt_text_bulk_done' ) ) return; // already ran
