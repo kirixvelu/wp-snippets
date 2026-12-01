@@ -1,5 +1,5 @@
 <?php
-// Add Security Headers
+// Add Security Headers / Kiri Vadivelu / 2026
 function add_security_headers() {
     header("Strict-Transport-Security: max-age=31536000; includeSubDomains; preload");
     // header("Content-Security-Policy: default-src 'self'; img-src 'self' data: https:; script-src 'self' 			'unsafe-inline' https:; style-src 'self' 'unsafe-inline' https:; frame-ancestors 'self'");
