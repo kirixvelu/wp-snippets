@@ -1,8 +1,8 @@
 <?php
-// Auto Image Meta / Kiri Vadivelu / 2026
-add_action( 'add_attachment', 'auto_image_meta' ); // On upload
+// Generate Image Meta / Kiri Vadivelu / 2026
+add_action( 'add_attachment', 'generate_image_meta' ); // On upload
 
-function auto_image_meta( $post_ID ) {
+function generate_image_meta( $post_ID ) {
     if ( ! wp_attachment_is_image( $post_ID ) ) return;
 
     $title = get_post( $post_ID )->post_title;
