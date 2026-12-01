@@ -1,7 +1,8 @@
 <?php
-// Auto Template Class / Kiri Vadivelu / 2026
-add_filter( 'body_class', 'custom_template_class' );
-function custom_template_class( $classes ) {
+// Generate Template Name / Kiri Vadivelu / 2026
+add_filter( 'body_class', 'generate_template_name' );
+
+function generate_template_name( $classes ) {
     global $post;
 
     if ( isset( $post ) ) {
@@ -13,6 +14,5 @@ function custom_template_class( $classes ) {
             $classes[] = 'template-' . $slug; // Appends to template name
         }
     }
-
     return $classes;
 } 
