@@ -1,20 +1,33 @@
 <?php
 // SEO Post Meta / Kiri Vadivelu / 2026
+// Default SEO image required for fallback
 function seo_post_meta() {
-    if (is_singular('post')) {
+    if ( is_single() ) {
         global $post;
-        $meta_desc = get_post_meta($post->ID, 'meta_description', true);
+        $title = get_the_title( $post->ID );
+        preg_match_all( '/<p[^>]*>(.*?)<\/p>/is', $post->post_content, $matches );
+        $description = wp_strip_all_tags( implode( ' ', $matches[1] ) );
+        $description = preg_replace( '/\s+/', ' ', $description );
+        $description = trim( $description );
+        if ( mb_strlen( $description ) > 160 ) {
+            $description = mb_substr( $description, 0, 157 ) . '...';
+        }
+        $url = get_permalink( $post->ID );
+        $site_name = get_bloginfo( 'name' );
 
-        if (empty($meta_desc)) {
-            $meta_desc = preg_replace('/\s+/', ' ', wp_strip_all_tags(strip_shortcodes(get_the_content($post))));
-            $meta_desc = trim($meta_desc);
-
-            if (strlen($meta_desc) > 160) {
-                $meta_desc = substr($meta_desc, 0, 160) . '...';
-            }
+        if ( has_post_thumbnail( $post->ID ) ) {
+            $image = wp_get_attachment_image_src( get_post_thumbnail_id( $post->ID ), 'full' );
+            $image = $image[0];
+        } else {
+            $image = get_site_url() . '/wp-content/uploads/og-default.jpg';
         }
 
-        echo '<meta name="description" content="' . esc_attr($meta_desc) . '" />' . "\n";
+        echo '<meta property="og:title" content="' . esc_attr( $title ) . '" />' . "\n";
+        echo '<meta property="og:description" content="' . esc_attr( $description ) . '" />' . "\n";
+        echo '<meta property="og:image" content="' . esc_url( $image ) . '" />' . "\n";
+        echo '<meta property="og:url" content="' . esc_url( $url ) . '" />' . "\n";
+        echo '<meta property="og:type" content="article" />' . "\n";
+        echo '<meta property="og:site_name" content="' . esc_attr( $site_name ) . '" />' . "\n";
     }
 }
-add_action('wp_head', 'seo_post_meta', 3);    
+add_action( 'wp_head', 'seo_post_meta', 5 );  
