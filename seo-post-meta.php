@@ -1,6 +1,6 @@
 <?php
 // SEO Post Meta / Kiri Vadivelu / 2026
-function custom_meta_description() {
+function seo_post_meta() {
     if (is_singular('post')) {
         global $post;
         $meta_desc = get_post_meta($post->ID, 'meta_description', true);
@@ -17,4 +17,4 @@ function custom_meta_description() {
         echo '<meta name="description" content="' . esc_attr($meta_desc) . '" />' . "\n";
     }
 }
-add_action('wp_head', 'custom_meta_description', 3); 
+add_action('wp_head', 'seo_post_meta', 3); 
