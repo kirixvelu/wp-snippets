@@ -1,5 +1,5 @@
 <?php
-// Limit Template Editing / Kiri Vadivelu / 2026
+// Limit Template Edit / Kiri Vadivelu / 2026
 
 $ALLOWED_USER_ID = 1; // Developer ID
 
