@@ -1,7 +1,7 @@
 <?php
 // SEO OG Meta / Kiri Vadivelu / 2026
 // Default OG image required for post image fallback
-function seo_post_meta() {
+function og_post_meta() {
     if ( is_single() ) {
         global $post;
         $title = get_the_title( $post->ID );
@@ -30,4 +30,4 @@ function seo_post_meta() {
         echo '<meta property="og:site_name" content="' . esc_attr( $site_name ) . '" />' . "\n";
     }
 }
-add_action( 'wp_head', 'seo_post_meta', 5 );  
+add_action( 'wp_head', 'og_post_meta', 5 );  
