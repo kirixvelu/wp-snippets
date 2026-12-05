@@ -1,5 +1,5 @@
 <?php
-// SEO Open Graph / Kiri Vadivelu / 2026
+// SEO OG Meta / Kiri Vadivelu / 2026
 // Default OG image required for post image fallback
 function seo_post_meta() {
     if ( is_single() ) {
@@ -21,7 +21,7 @@ function seo_post_meta() {
         } else {
             $image = get_site_url() . '/wp-content/uploads/og-default.jpg';
         }
-
+        echo '<!-- OG Meta Tags -->' . "\n";
         echo '<meta property="og:title" content="' . esc_attr( $title ) . '" />' . "\n";
         echo '<meta property="og:description" content="' . esc_attr( $description ) . '" />' . "\n";
         echo '<meta property="og:image" content="' . esc_url( $image ) . '" />' . "\n";

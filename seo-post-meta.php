@@ -13,7 +13,7 @@ function seo_post_meta() {
                 $meta_desc = substr($meta_desc, 0, 160) . '...';
             }
         }
-
+        echo '<!-- Post Meta Tag -->' . "\n";
         echo '<meta name="description" content="' . esc_attr($meta_desc) . '" />' . "\n";
     }
 }

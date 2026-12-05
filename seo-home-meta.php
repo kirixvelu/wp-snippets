@@ -1,5 +1,5 @@
 <?php
-// SEO Front Meta / Kiri Vadivelu / 2026
+// SEO Home Meta / Kiri Vadivelu / 2026
 function front_page_meta() {
     if ( is_front_page() ) {
         echo '<meta name="description" content="' . esc_attr( get_bloginfo( 'description' ) ) . '" />' . "\n";

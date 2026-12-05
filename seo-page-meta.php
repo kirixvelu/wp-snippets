@@ -15,7 +15,7 @@ function seo_page_meta() {
                 $meta_desc = substr($meta_desc, 0, 160) . '...';
             }
         }
-
+        echo '<!-- Page Meta Tag -->' . "\n";
         echo '<meta name="description" content="' . esc_attr($meta_desc) . '" />' . "\n";
     }
 }

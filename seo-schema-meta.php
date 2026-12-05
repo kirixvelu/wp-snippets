@@ -1,5 +1,5 @@
 <?php
-// Add schema to single post 
+// SEO Schema Meta 
 add_action('wp_head', 'schema_single_post');
 function schema_single_post() {
     if ( ! is_single() ) return;

@@ -1,5 +1,5 @@
 <?php
-// Web App Meta / Kiri Vadivelu / 2026
+// SEO Site Meta / Kiri Vadivelu / 2026
 function web_app_meta() {
     echo '<!-- Site Meta Tags -->' . "\n";
     echo '<meta name="application-name" content="Site Name">' . "\n";
