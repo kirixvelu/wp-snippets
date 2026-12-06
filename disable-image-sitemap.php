@@ -1,0 +1,3 @@
+<?php
+// Disable Image Sitemap / Kiri Vadivelu / 2026
+add_filter( 'jetpack_sitemap_image_skip_post', '__return_true' ); 
