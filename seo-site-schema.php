@@ -20,15 +20,20 @@ function add_site_schema() {
             "@type" => "SearchAction",
             "target" => home_url('/?s={search_term_string}'),
             "query-input" => "required name=search_term_string"
-        ]
+        ],
+        "creator" => [
+            "@type" => "Organization",
+            "name" => "Your Design Agency",
+            "@id" => "https://youragency.com/#Organization"
+          ]
     ];
 
     $organization = [
         "@context" => "https://schema.org",
         "@type" => "Organization",
         "@id" => home_url() . "#organization",
-        "name" => "Publisher Name",
-        "url" => "https://www.publisherwebsite.com",
+        "name" => get_bloginfo('name'),
+        "url" => home_url(),
         "logo" => get_site_icon_url()
     ];
 
