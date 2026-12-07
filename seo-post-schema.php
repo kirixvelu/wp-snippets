@@ -21,6 +21,11 @@ function add_article_schema() {
             "@type" => "Person",
             "name" => get_the_author_meta('display_name', $post->post_author)
         ],
+         "creator" => [
+            "@type" => "Organization",
+            "name" => "Your Design Agency",
+            "@id" => "https://youragency.com/#Organization"
+          ],
         "publisher" => [
             "@type" => "Organization",
             "@id" => home_url() . "#organization"
