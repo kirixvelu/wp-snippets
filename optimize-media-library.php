@@ -1,8 +1,8 @@
 <?php
 // Optimize Media Library / Kiri Vadivelu / 2026
 // Delete unscaled original image after conversion
-add_filter( 'wp_generate_attachment_metadata', 'delete_original_after_scale', 10, 3 );
-function delete_original_after_scale( $metadata, $attachment_id, $context = '' ) {
+add_filter( 'wp_generate_attachment_metadata', 'delete_original_after', 10, 3 );
+function delete_original_after( $metadata, $attachment_id, $context = '' ) {
     // Only act on new uploads, not thumbnail regeneration
     if ( $context !== 'create' || empty( $metadata['original_image'] ) ) {
         return $metadata;
