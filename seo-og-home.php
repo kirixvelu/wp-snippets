@@ -1,6 +1,5 @@
 <?php
 // SEO OG Home / Kiri Vadivelu / 2026
-// SEO OG Home / Kiri Vadivelu / 2026
 function og_home_tag() {
     if ( is_front_page() ) {
         $site_name   = get_bloginfo( 'name' );
@@ -16,4 +15,4 @@ function og_home_tag() {
         echo '<meta property="og:image" content="' . esc_url( $logo_url ) . '" />' . "\n";
     }
 }
-add_action( 'wp_head', 'og_home_tag', 1 );   
+add_action( 'wp_head', 'og_home_tag', 3 );   
