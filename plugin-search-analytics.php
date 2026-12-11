@@ -2,8 +2,8 @@
 /**
  * WP Search Analytics / Kiri Vadivelu / 2026
  * 
- * Summary ------------------------------------------------------
- * Logs search queries to wp-content/logs/search.log
+ * // ─── Plugin Summary ───────────────────────────────────────────────────────────────────
+ * Log search queries to wp-content/logs/search.log
  * Collect search term, result counts, referrer page
  * Log visitor city, environment & application version
  * View full 50 entries in admin menu with recent first
@@ -13,6 +13,7 @@
  * Skip personally identifiable user data from log
  * Use counter to truncate the search to latest 1000
  * Use Ipapi free api to find visitor city and state
+ * Use NA default for table cells when missing data
  * Optionally clear log, plus export log into csv format
  */
 
