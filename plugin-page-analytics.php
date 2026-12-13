@@ -1,5 +1,5 @@
 <?php
-/* Error 404 Analytics / Kiri Vadivelu / 2026
+/* Page Analytics / Kiri Vadivelu / 2026
 *
 // ─── Plugin Summary ───────────────────────────────────────────────────────────────────
 * Log 404 error to wp-content/logs/404.log
