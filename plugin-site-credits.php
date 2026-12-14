@@ -1,7 +1,7 @@
 <?php
 /**
  * Plugin Name: Site Credits
- * Description: Publish human.txt file with admin UI for continous workflow
+ * Description: Publish human.txt file with admin UI for continuous workflow
  * Author: Kiri Vadivelu (with assistance from Claude AI)
  */
 
