@@ -1,9 +1,9 @@
 <?php
-// Name: Delete Default File
-// Description: Auto delete extra files
+// Name: WP Delete Default
+// Description: Auto delete default files
 // Type: MU Plugin
 // Context: Everywhere
-// Author: Kiri Vadivelu
+// Author: Kiri Vadivelu (with assistance from Claude AI)
 // Year: 2026
 
 function delete_wp_default_files() {
